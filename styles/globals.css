@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Cinzel font (similar to Luminari) */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&display=swap');
+
+.font-brand {
+  font-family: 'Cinzel', Georgia, serif;
+}
